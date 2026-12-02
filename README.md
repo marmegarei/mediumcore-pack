@@ -1,6 +1,6 @@
 # MediumCore SMP fish sprites
 
-Optional resource pack for the MediumCore SMP server: a raw and a cooked sprite for each of the 24 fish (Minecraft 26.3, pack format 97).
+Optional resource pack for the MediumCore SMP server: a raw and a cooked sprite for each of the 24 fish, plus a cooked tropical fish and a cooked pufferfish (Minecraft 26.3, pack format 97).
 The server offers it when you join (and with `/pack`); declining it changes nothing but the look of the fish.
 
 ![sprites](sprites.png)
